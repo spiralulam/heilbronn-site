@@ -1,5 +1,5 @@
 {
- "ref": "Heilbronn-Qwen-Lab automated hopper campaign 2026-12-08/09 (self-driving controller: stagnation kills, incumbent chaining, basin hopping; 2-worker arm, OpenCL explore, perturbed-head restart sigma 0.1, seed 97227), certified vs the current main with cert.sh.",
- "credit": "Henri Roeck, December 2026",
- "note": "Beats the current main by exactly one double-ULP (1.1e-19, 1.5e-14%); found by unattended basin-hopping search. Exact-verified with the lab verifier (rational arithmetic, all triples)."
+ "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate (scheme adapted from cnemri/heilbronn-alphaevolve; C1 and symmetric orbits), soft-min basin hopping, vertical seeding, trust-region SLP polish",
+ "credit": "Nathan Sudermann-Merx, December 2026",
+ "note": "Found by ruin-and-recreate / basin-hopping search; coordinates are the SLP-polished double-precision optimum, truncated toward zero."
 }
