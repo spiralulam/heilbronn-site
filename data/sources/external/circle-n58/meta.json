@@ -1,5 +1,5 @@
 {
- "ref": "S1N search (S1N-PROG), December 2026: one point removed from this site's circle n=59 record (the second-best single removal), then sequential-LP max-min re-optimisation in the disk; all C(58,3) triangles checked in exact big-integer arithmetic",
- "credit": "Juan Luis Linares, December 2026",
- "note": "Found with S1N, Juan Luis Linares's own tool system, with AI assistance (Claude, Anthropic); independently re-checked in exact rational arithmetic by a second AI (DeepSeek). Coordinates are the double-precision optimum truncated toward zero (20 decimals, zero-padded to 30) and checked exactly inside the disk. This candidate supersedes the previous n=58 record by Nathan Sudermann-Merx (December 2026), value 0.00174403951028964610638268600198..., by about 0.27%; the coordinates and credit of Nathan Sudermann-Merx remain in git history and are acknowledged here. Starting configuration: Nathan Sudermann-Merx's circle n=59 configuration (this site's n=59 record); with thanks to Nathan Sudermann-Merx, whose configurations made this improvement possible."
+ "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate in the disk (boundary points parametrised by angle), soft-min basin hopping, trust-region SLP polish",
+ "credit": "Nathan Sudermann-Merx, December 2026",
+ "note": "Found by ruin-and-recreate / basin-hopping search; SLP polish, then the tie system (all near-minimal triangles equal) solved by Newton iteration in 57-digit arithmetic; coordinates truncated toward zero (32 decimals) and checked exactly inside the disk."
 }
