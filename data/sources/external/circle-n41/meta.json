@@ -1,5 +1,5 @@
 {
- "ref": "Zeel Patel, December 2026: three points removed from this site's circle n=44 record, then sequential-LP max-min re-optimisation of the remaining 41, then a high-precision Newton solve of the tie system",
- "credit": "Zeel Patel, December 2026",
- "note": "Derived from the circle n = 44 record on this site as of 12 December 2026 (Sudermann-Merx) by removing three points and re-optimising the remaining 41 with sequential linear programming. The tie system (69 equal minimal triangles, 8 points on the circle) was then solved by Newton iteration in 90-digit arithmetic; coordinates are truncated toward zero to 32 decimals and checked exactly inside the disk."
+ "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate in the disk (boundary points parametrised by angle), soft-min basin hopping, trust-region SLP polish",
+ "credit": "Nathan Sudermann-Merx, December 2026",
+ "note": "Found by ruin-and-recreate / basin-hopping search; SLP polish, then the tie system (all near-minimal triangles equal) solved by Newton iteration in 57-digit arithmetic; coordinates truncated toward zero (32 decimals) and checked exactly inside the disk."
 }
