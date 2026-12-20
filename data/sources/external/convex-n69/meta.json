@@ -1,5 +1,5 @@
 {
-  "ref": "CPU search with OpenAI Codex. Seed from tejstead/heilbronn-site@fd53720, convex n=68 (Yubin Kim (MIT Media Lab)).",
-  "credit": "Shuaizhi Cheng, December 2026",
-  "note": "A grid search found a site for an additional point in the convex n=68 configuration. Successive linear programming and high-precision refinement gave a new order type, verified by a change in the distribution of line-side counts."
+ "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate (scheme adapted from cnemri/heilbronn-alphaevolve; C1 and symmetric orbits), soft-min basin hopping, vertical seeding, trust-region SLP polish",
+ "credit": "Nathan Sudermann-Merx, December 2026",
+ "note": "Found by ruin-and-recreate / basin-hopping search; coordinates are the SLP-polished double-precision optimum, truncated toward zero."
 }
