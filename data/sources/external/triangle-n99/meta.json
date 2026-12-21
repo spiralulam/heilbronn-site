@@ -1,5 +1,5 @@
 {
-  "ref": "AI-assisted search using OpenAI Codex, December 2026. Seed by Shuaizhi Cheng, tejstead/heilbronn-site triangle-n99, Git blob 0619989c1ef7570fa5ac68c5081ee9bd6a5c2b32.",
-  "credit": "Daniel Kim, December 2026",
-  "note": "Starting from Shuaizhi Cheng’s configuration, an OpenAI Codex search reversed the orientation of triple (42, 86, 97) in zero-based order, then refined all points with successive linear programming and high-precision corrections."
+ "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate (scheme adapted from cnemri/heilbronn-alphaevolve; C1 and symmetric orbits), soft-min basin hopping, vertical seeding, trust-region SLP polish",
+ "credit": "Nathan Sudermann-Merx, December 2026",
+ "note": "Found by ruin-and-recreate / basin-hopping search; coordinates are the SLP-polished double-precision optimum, truncated toward zero."
 }
