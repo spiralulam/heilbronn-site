@@ -1,5 +1,5 @@
 {
- "ref": "Automated search run, 23 December 2026: one point removed from our own 54-point layout, then an annealed relocate/flip search with trust-region sequential linear programming without symmetry",
- "credit": "Syed Faizyab Mujtaba, December 2026",
- "note": "Obtained from our own 54-point layout by removing one point and re-optimising without symmetry, with a program written with Claude Opus 5.6. The minimum over all triples was checked in exact rational arithmetic; coordinates refined to 30 decimals."
+ "ref": "Nathan Sudermann-Merx search campaign, December 2026: stress-weighted ruin-and-recreate in the disk (boundary points parametrised by angle), soft-min basin hopping, trust-region SLP polish",
+ "credit": "Nathan Sudermann-Merx, December 2026",
+ "note": "Found by ruin-and-recreate / basin-hopping search; SLP polish, then the tie system (all near-minimal triangles equal) solved by Newton iteration in 57-digit arithmetic; coordinates truncated toward zero (32 decimals) and checked exactly inside the disk."
 }
